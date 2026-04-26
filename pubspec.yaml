@@ -1,0 +1,30 @@
+name: poke_db
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.3
+
+dependencies:
+  dio: ^5.9.2
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^3.3.1
+  go_router: ^17.2.2
+  google_fonts: ^8.0.2
+  riverpod_annotation: ^4.0.2
+  share_plus: ^13.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  riverpod_generator: ^4.0.3
+  build_runner: ^2.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/icons/
